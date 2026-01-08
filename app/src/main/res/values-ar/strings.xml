@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">الحاسبة الاحترافية</string>
+    <string name="history_title">سجل العمليات</string>
+    <string name="clear_history">محو السجل</string>
+    <string name="no_history">لا توجد عمليات سابقة</string>
+    <string name="close">إغلاق</string>
+    <string name="error">خطأ</string>
+</resources>
